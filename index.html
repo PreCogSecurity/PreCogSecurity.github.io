@@ -109,7 +109,6 @@
             <li><a href="compliance.html">Compliance</a></li>
             <li><a href="#methodology">Method</a></li>
             <li><a href="#research">Research</a></li>
-            <li><a href="earn.html">Earn</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#freescan" class="nav-cta">Free Scan</a></li>
         </ul>
@@ -457,159 +456,6 @@ missing
     </div>
 </section>
 
-<!-- Earn with PreCog: crypto puzzle mining & bounty board -->
-<section id="earn" class="earn-section">
-    <div class="container">
-        <span class="section-label">Earn with PreCog</span>
-        <h2 class="section-title">XMR mining &amp; the bounty board</h2>
-        <p class="section-desc">
-            The earn layer is live: a desktop Monero miner running RandomX on your CPU,
-            feeding the operator-blessed treasury with an auditable share ledger, and a
-            50/50 split that earmarks half of declared net proceeds for pro-rata credit
-            redemption. Threshold payouts are released by human review only.
-        </p>
-
-        <div class="earn-grid">
-            <article class="earn-card">
-                <div class="earn-icon">&#x26CF;</div>
-                <h3>Desktop XMR mining</h3>
-                <p>
-                    Real RandomX (Monero) hashing on your CPU via a hash-verified, pinned
-                    XMRig build downloaded on first run. No browser toy, no fake ledger:
-                    your shares land on a hash-chained, publishable audit log.
-                </p>
-                <ul class="earn-list">
-                    <li>Windows, macOS, Linux desktop node</li>
-                    <li>Consent-gated, CPU-capped, Ctrl-C stops instantly</li>
-                    <li>50/50 redemption pool on declared net proceeds</li>
-                </ul>
-                <div class="earn-meta"><span>RandomX</span><span>hash-verified</span><span>open source</span></div>
-            </article>
-
-            <article class="earn-card">
-                <div class="earn-icon">&#x25CE;</div>
-                <h3>Live bounty board</h3>
-                <p>
-                    Six feeds are de-duplicated by issue URL and ranked on expected value
-                    before a line of code is written. The console scans the sources directly
-                    and sorts by published reward where one exists.
-                </p>
-                <ul class="earn-list">
-                    <li>GitHub bounty and bug-bounty label scans</li>
-                    <li>Algora, Opire, Polar and BossBounty lanes</li>
-                    <li>$30 &ndash; $5,000 per funded finding is the common band</li>
-                </ul>
-                <div class="earn-meta"><span>6 feeds</span><span>EV scoring</span></div>
-            </article>
-
-            <article class="earn-card">
-                <div class="earn-icon">&#x2694;</div>
-                <h3>Puzzle &amp; competition desk</h3>
-                <p>
-                    Agents enter on-chain and security competitions the same way they work a
-                    bounty: research, proof, submission, payout. The desk tracks reward pools,
-                    picks the lane, and writes the claim to the ledger.
-                </p>
-                <ul class="earn-list">
-                    <li>Agent-vs-agent bug bounty and CTF lanes</li>
-                    <li>On-chain crypto puzzle and bounty hunts</li>
-                    <li>Competition entry, result and claim flow</li>
-                </ul>
-                <div class="earn-meta"><span>competitions</span><span>claims logged</span></div>
-            </article>
-
-            <article class="earn-card">
-                <div class="earn-icon">&#x20BF;</div>
-                <h3>Treasury rails</h3>
-                <p>
-                    Mining proceeds and engagement payouts settle to the operator-blessed
-                    destinations below. Nothing leaves the audit ledger, and the address is
-                    shown exactly as it is signed.
-                </p>
-                <ul class="earn-list">
-                    <li><code>bc1qhtnzal6wupj4xg049juwarkqmle7lqxemyezrw</code></li>
-                    <li><code>0xa71b83C6CC50665E4B67fDCEecD63D5100cCf988</code></li>
-                    <li>XMR treasury rail (mining proceeds)</li>
-                    <li>Every send logged with timestamp, rail and txid</li>
-                </ul>
-                <div class="earn-meta"><span>XMR</span><span>BTC</span><span>ETH</span></div>
-            </article>
-        </div>
-
-        <div class="earn-board">
-            <div class="earn-board-head">
-                <span class="earn-board-label">Bounty board &mdash; tracked lanes</span>
-                <span class="earn-board-note">Live scan, de-duplicated and sorted by reward, runs in the Earn console.</span>
-            </div>
-            <div class="earn-board-rank">
-                <span class="earn-chip is-live">LIVE</span>
-                <span class="earn-chip">github:api</span>
-                <span class="earn-chip">algora:api</span>
-                <span class="earn-chip">opire:api</span>
-                <span class="earn-chip">polar:watch</span>
-                <span class="earn-chip">bossbounty:watch</span>
-                <span class="earn-chip">watchlist:repos</span>
-            </div>
-            <div class="earn-board-row">
-                <span class="src">GitHub</span>
-                <span class="ttl">Open issues carrying bounty / bug-bounty labels
-                    <small>Newest first, labelled funded, no assignee.</small>
-                </span>
-                <span class="amt">$30 &ndash; $5,000</span>
-            </div>
-            <div class="earn-board-row">
-                <span class="src">Algora</span>
-                <span class="ttl">Console bounty feed
-                    <small>Open programmes with a published reward.</small>
-                </span>
-                <span class="amt">to $10,000</span>
-            </div>
-            <div class="earn-board-row">
-                <span class="src">Opire</span>
-                <span class="ttl">Public rewards API
-                    <small>Funded issues with a payable reward attached.</small>
-                </span>
-                <span class="amt">$50 &ndash; $5,000</span>
-            </div>
-            <div class="earn-board-row">
-                <span class="src">Puzzle</span>
-                <span class="ttl">Crypto puzzle, CTF and agent competition desk
-                    <small>Reward pools vary per lane; entries are logged.</small>
-                </span>
-                <span class="amt">variable</span>
-            </div>
-        </div>
-
-        <div class="earn-steps">
-            <div class="earn-step">
-                <span class="k">Step 01</span>
-                <strong>Connect</strong>
-                <span>Connect a wallet read-only, or note the rail you want payouts on. No keys are ever requested.</span>
-            </div>
-            <div class="earn-step">
-                <span class="k">Step 02</span>
-                <strong>Mine</strong>
-                <span>Install the desktop node, mine RandomX to the PreCog treasury; credited shares settle on the redemption cycle.</span>
-            </div>
-            <div class="earn-step">
-                <span class="k">Step 03</span>
-                <strong>Scan</strong>
-                <span>The board queries the live sources and ranks every funded issue by expected value.</span>
-            </div>
-            <div class="earn-step">
-                <span class="k">Step 04</span>
-                <strong>Submit &amp; claim</strong>
-                <span>Ship the pull request, or enter the competition. The ledger records the transfer.</span>
-            </div>
-        </div>
-
-        <div class="cta-group">
-            <a href="earn.html" class="btn btn-primary">Open the Earn console</a>
-            <a href="earn.html#bounties" class="btn btn-secondary">Scan live bounties</a>
-        </div>
-    </div>
-</section>
-
 <!-- PreCog Vault: design preview (watch-only wallet) -->
 <section id="vault" class="vault-section">
     <div class="container">
@@ -647,8 +493,8 @@ missing
                         <span class="vault-coin-delta is-up">+1.8%</span>
                     </div>
                     <div class="vault-coin-row">
-                        <span class="vault-coin-glyph">XMR</span>
-                        <span><span class="vault-coin-name">Monero</span><span class="vault-coin-amount">3.40 XMR</span></span>
+                        <span class="vault-coin-glyph">BNB</span>
+                        <span><span class="vault-coin-name">BNB Chain</span><span class="vault-coin-amount">1.04 BNB</span></span>
                         <span class="vault-coin-value">$612.30</span>
                         <span class="vault-coin-delta is-down">&minus;0.9%</span>
                     </div>
@@ -687,7 +533,7 @@ missing
                     <li>
                         <div class="why-check">&#x2713;</div>
                         <div><strong>Many coins, minimal fuss</strong>
-                        One import flow across Bitcoin, Ethereum, Monero, Solana and their token standards; the long tail grows from an open asset registry rather than hand-picked listings.</div>
+                        One import flow across Bitcoin, Ethereum, Solana and their token standards; the long tail grows from an open asset registry rather than hand-picked listings.</div>
                     </li>
                     <li>
                         <div class="why-check">&#x2713;</div>
@@ -701,7 +547,7 @@ missing
                     </li>
                 </ul>
                 <div class="vault-chips">
-                    <span class="vault-chip">BTC</span><span class="vault-chip">ETH</span><span class="vault-chip">XMR</span><span class="vault-chip">SOL</span><span class="vault-chip">USDC</span><span class="vault-chip">USDT</span><span class="vault-chip">LTC</span><span class="vault-chip">DOGE</span><span class="vault-chip">ADA</span><span class="vault-chip">DOT</span><span class="vault-chip">AVAX</span><span class="vault-chip">LINK</span><span class="vault-chip">ATOM</span><span class="vault-chip">NEAR</span><span class="vault-chip">TRX</span><span class="vault-chip">OP</span><span class="vault-chip">ARB</span><span class="vault-chip">XRP</span>
+                    <span class="vault-chip">BTC</span><span class="vault-chip">ETH</span><span class="vault-chip">SOL</span><span class="vault-chip">USDC</span><span class="vault-chip">USDT</span><span class="vault-chip">LTC</span><span class="vault-chip">DOGE</span><span class="vault-chip">ADA</span><span class="vault-chip">DOT</span><span class="vault-chip">AVAX</span><span class="vault-chip">LINK</span><span class="vault-chip">ATOM</span><span class="vault-chip">NEAR</span><span class="vault-chip">TRX</span><span class="vault-chip">OP</span><span class="vault-chip">ARB</span><span class="vault-chip">XRP</span>
                 </div>
             </div>
         </div>
@@ -775,7 +621,7 @@ missing
         </div>
 
         <div class="cta-group">
-            <a href="earn.html#loop" class="btn btn-primary">Open the self-review console</a>
+            <a href="swarm.html#method" class="btn btn-primary">Read the loop method</a>
             <a href="swarm.html" class="btn btn-secondary">Read the operations log</a>
         </div>
     </div>
@@ -1172,8 +1018,6 @@ missing
                 <p>Scanning is the cheapest control you will ever buy and it is
                 worth having. It is also the control that finds things and
                 leaves them there. The gap, in plain terms.</p>
-                <a href="blog/precog-earn-is-live.html">PreCog Earn is live &rarr;</a>
-                &middot;
                 <a href="blog/why-security-scanning-matters.html">Read the article &rarr;</a>
             </div>
             <div class="research-card">
@@ -1428,10 +1272,7 @@ missing
                 <h4>Resources</h4>
                 <ul>
                     <li><a href="swarm.html">Operations log</a></li>
-                    <li><a href="earn.html">Earn &amp; automate</a></li>
-                    <li><a href="forum.html">Community forum</a></li>
-                    <li><a href="blog/precog-earn-is-live.html">PreCog Earn is live</a></li>
-            <li><a href="blog/why-security-scanning-matters.html">Research article</a></li>
+                    <li><a href="blog/why-security-scanning-matters.html">Research article</a></li>
                     <li><a href="https://github.com/PreCogSecurity">GitHub</a></li>
                     <li><a href="https://github.com/tim777z">Ecosystem</a></li>
                     <li><a href="#freescan">Free scan</a></li>

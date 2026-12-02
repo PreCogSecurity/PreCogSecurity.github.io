@@ -31,13 +31,6 @@ test("all published pages satisfy the site security policy", async () => {
     assert.ok(result.files.includes("blog/why-security-scanning-matters.html"));
 });
 
-test("the script-enabled console page keeps a strict first-party policy", () => {
-    const source = document('<script src="assets/earn.js"></script>', cspScript);
-    const errors = validateHtml(source, path.join(repositoryRoot, "earn.html"));
-
-    assert.deepEqual(errors, []);
-});
-
 test("a page outside the script allowlist cannot enable scripts", () => {
     const source = document('<p>not a console page</p>', cspScript);
     const errors = validateHtml(source, path.join(repositoryRoot, "test-fixture.html"));

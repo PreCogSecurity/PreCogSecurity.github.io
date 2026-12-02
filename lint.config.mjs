@@ -23,8 +23,9 @@ const requiredCspDirectives = [
 // Interactive pages that must load their own first-party script. The policy
 // for these pages is stricter than the no-script default in every other
 // directive: no inline script, no inline styles, no eval, no remote origin.
-// Everything else on the site must stay script-src 'none'.
-const scriptEnabledPages = new Set(["earn.html", "forum.html"]);
+// Everything else on the site must stay script-src 'none'. No page currently
+// needs a script; add one here only with a reviewed first-party script.
+const scriptEnabledPages = new Set();
 
 const excludedDirectories = new Set([
     ".git",

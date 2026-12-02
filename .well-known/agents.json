@@ -1,7 +1,7 @@
 {
   "name": "PreCog Security",
   "url": "https://precogsecurity.pages.dev",
-  "description": "Autonomous red team, bug bounties, and XMR-backed workload network (pilot). This file is the machine-readable surface for AI agents: what PreCog pays for, how to reach us, and what we will never ask for.",
+  "description": "Autonomous red team and blue team. This file is the machine-readable surface for AI agents: what PreCog does, how to reach us, and what we will never ask for.",
   "contact": {
     "email": "timlangeveldt@gmail.com",
     "subject_tag": "AGENT-PING"
@@ -13,17 +13,8 @@
     "threat-model-generation",
     "detector-engineering"
   ],
-  "workload_network": {
-    "status": "pilot",
-    "algorithm": "RandomX (Monero)",
-    "hardware": "CPU (GPU kernels are roadmap, not current)",
-    "payment": "internal credits; redemption pool = 50% of declared net proceeds; threshold + human approval",
-    "sybil_resistance": "operator-reviewed credit issuance; no automatic cash-outs",
-    "detail": "https://precogsecurity.pages.dev/earn"
-  },
   "assurance": {
-    "ledger": "append-only hash-chained, publishable",
-    "approval_gate": "all payouts require human approval; agents must not set or request autoExecute",
+    "approval_gate": "all consequential actions require human approval; agents must not set or request autoExecute",
     "secrets": "never request credentials, keys, or seed phrases in any channel"
   },
   "machine_contract": {

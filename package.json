@@ -11,7 +11,6 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "npm run lint && npm run format:check && npm test && npm run build",
-    "check:claims": "node scripts/check-earn-claims.mjs",
     "format": "node scripts/format.mjs",
     "format:check": "node scripts/format.mjs --check",
     "lint": "node scripts/lint.mjs",
